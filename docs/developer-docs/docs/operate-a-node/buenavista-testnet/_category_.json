@@ -1,0 +1,11 @@
+{
+  "position": 4,
+  "label": "Buenavista testnet",
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Networks"
+  },
+  "customProps": {}
+}
